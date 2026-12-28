@@ -58,33 +58,6 @@
   
   
   <entry>
-    <title>计算机网络</title>
-    <link href="/26Fall/Net/"/>
-    <url>/26Fall/Net/</url>
-    
-    <content type="html"><![CDATA[]]></content>
-    
-    
-    <categories>
-      
-      <category>笔记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>计算机</tag>
-      
-      <tag>大三上</tag>
-      
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
     <title>大二暑假自学笔记</title>
     <link href="/CSDIY/CSDIY-5/"/>
     <url>/CSDIY/CSDIY-5/</url>
@@ -321,9 +294,9 @@
     
     <tags>
       
-      <tag>大二上</tag>
-      
       <tag>物理</tag>
+      
+      <tag>大二上</tag>
       
     </tags>
     
@@ -429,9 +402,9 @@
     
     <tags>
       
-      <tag>大二上</tag>
-      
       <tag>物理</tag>
+      
+      <tag>大二上</tag>
       
     </tags>
     
@@ -757,9 +730,9 @@
     
     <tags>
       
-      <tag>物理</tag>
-      
       <tag>大一下</tag>
+      
+      <tag>物理</tag>
       
     </tags>
     
